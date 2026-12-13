@@ -1,7 +1,7 @@
 $ErrorActionPreference = 'Stop'
 
-$compiler = (Get-Command iverilog -CommandType Application).Source
-$runtime = (Get-Command vvp -CommandType Application).Source
+$compiler = (Get-Command iverilog -CommandType Application -TotalCount 1).Source
+$runtime = (Get-Command vvp -CommandType Application -TotalCount 1).Source
 $testbenches = @(
     'alu',
     'register_file',
