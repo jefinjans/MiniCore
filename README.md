@@ -1,5 +1,7 @@
 # MiniCore
 
+[![Verification](https://github.com/jefinjans/MiniCore/actions/workflows/verification.yml/badge.svg?branch=main&event=push)](https://github.com/jefinjans/MiniCore/actions/workflows/verification.yml)
+
 MiniCore is an educational single-cycle 8-bit CPU in Verilog and SystemVerilog. It fetches 16-bit instructions from ROM, operates on four 8-bit registers, and reads and writes a separate 256-byte data RAM shared by ordinary data accesses and the stack.
 
 The [architecture diagram](docs/architecture.md) follows a word from instruction fetch to writeback. The [instruction-set reference](docs/instruction-set.md) defines the encodings, and the [verification report](docs/verification.md) records the full suite and the key waveform transitions.
