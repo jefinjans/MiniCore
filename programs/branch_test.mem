@@ -1,0 +1,14 @@
+@00
+7405 // 00: LDI R1, 0x05
+9122 // 01: STORE R1, [0x22]
+8822 // 02: LOAD R2, [0x22]
+1D80 // 03: SUB R3, R1, R2 (zero set)
+B006 // 04: JZ 0x06 (taken)
+F000 // 05: Reserved opcode marks an incorrect path
+0D80 // 06: ADD R3, R1, R2 (zero clear)
+B00C // 07: JZ 0x0C (falls through)
+9322 // 08: STORE R3, [0x22]
+A00B // 09: JMP 0x0B
+F000 // 0A: Reserved opcode marks an incorrect path
+C000 // 0B: HALT
+F000 // 0C: Reserved opcode marks an incorrect path

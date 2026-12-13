@@ -1,0 +1,4 @@
+@00
+78A5 // LDI R2, 0xA5
+E800 // POP R2 on an empty stack; R2 must keep its old value.
+C000 // HALT must not be reached.

@@ -1,0 +1,15 @@
+@28
+register_file_tb.clk
+register_file_tb.reset
+register_file_tb.write_enable
+register_file_tb.write_addr[1:0]
+@22
+register_file_tb.write_data[7:0]
+@28
+register_file_tb.read_addr_a[1:0]
+@22
+register_file_tb.read_data_a[7:0]
+@28
+register_file_tb.read_addr_b[1:0]
+@22
+register_file_tb.read_data_b[7:0]

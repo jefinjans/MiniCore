@@ -1,0 +1,302 @@
+$date
+	Sun Dec 13 23:55:21 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module cpu_tb $end
+$var wire 8 ! example_ram_14 [7:0] $end
+$var wire 8 " example_pc [7:0] $end
+$var wire 1 # example_illegal $end
+$var wire 1 $ example_halted $end
+$var wire 8 % branch_pc [7:0] $end
+$var wire 1 & branch_illegal $end
+$var wire 1 ' branch_halted $end
+$var reg 1 ( clk $end
+$var reg 1 ) reset_branch $end
+$var reg 1 * reset_example $end
+$upscope $end
+$scope module cpu_tb $end
+$scope module example $end
+$var wire 1 ( clk $end
+$var wire 1 + data_write_enable $end
+$var wire 1 $ halted $end
+$var wire 1 # illegal $end
+$var wire 1 * reset $end
+$var wire 1 , stack_blocked $end
+$var wire 1 - stack_fault $end
+$var wire 2 . writeback_sel [1:0] $end
+$var wire 1 / stack_push $end
+$var wire 1 0 stack_pop $end
+$var wire 8 1 stack_address [7:0] $end
+$var wire 8 2 source_b [7:0] $end
+$var wire 8 3 source_a [7:0] $end
+$var wire 2 4 rs2 [1:0] $end
+$var wire 2 5 rs1 [1:0] $end
+$var wire 1 6 reg_write $end
+$var wire 2 7 rd [1:0] $end
+$var wire 1 8 pc_load $end
+$var wire 1 9 pc_enable $end
+$var wire 8 : pc [7:0] $end
+$var wire 4 ; opcode [3:0] $end
+$var wire 8 < memory_data [7:0] $end
+$var wire 1 = mem_write $end
+$var wire 1 > mem_read $end
+$var wire 16 ? instruction [15:0] $end
+$var wire 8 @ imm8 [7:0] $end
+$var wire 1 A illegal_decoded $end
+$var wire 1 B halt_decoded $end
+$var wire 1 C flags_write $end
+$var wire 8 D data_address [7:0] $end
+$var wire 1 E alu_zero $end
+$var wire 8 F alu_result [7:0] $end
+$var wire 3 G alu_op [2:0] $end
+$var wire 1 H alu_negative $end
+$var wire 1 I alu_carry $end
+$var parameter 200 J INIT_FILE $end
+$var parameter 8 K STACK_EMPTY $end
+$var parameter 8 L STACK_FULL $end
+$var parameter 2 M WB_ALU $end
+$var parameter 2 N WB_IMM $end
+$var parameter 2 O WB_MEM $end
+$var reg 1 P carry_flag $end
+$var reg 1 Q negative_flag $end
+$var reg 8 R sp [7:0] $end
+$var reg 8 S writeback_data [7:0] $end
+$var reg 1 T zero_flag $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b10 O
+b1 N
+b0 M
+b1111111 L
+b11111111 K
+b1110000011100100110111101100111011100100110000101101101011100110010111101110100011001010111001101110100010111110111000001110010011011110110011101110010011000010110110100101110011011010110010101101101 J
+$end
+#0
+$dumpvars
+xT
+b0 S
+bx R
+xQ
+xP
+xI
+xH
+bx G
+bx F
+xE
+bx D
+xC
+xB
+xA
+bx @
+bx ?
+x>
+x=
+b0 <
+bx ;
+bx :
+x9
+x8
+bx 7
+x6
+bx 5
+bx 4
+bx 3
+bx 2
+bx 1
+x0
+x/
+bx .
+0-
+x,
+0+
+1*
+1)
+0(
+0'
+0&
+bx %
+0$
+0#
+bx "
+bx !
+$end
+#5000
+b101 S
+0,
+0H
+b101 D
+b11111111 1
+1E
+b0 F
+0I
+b101 @
+b0 2
+b0 4
+b0 3
+b0 5
+b1 7
+b111 ;
+00
+0/
+0A
+0B
+08
+19
+0C
+0=
+0>
+16
+b1 .
+b0 G
+b111010000000101 ?
+b0 "
+b0 :
+0Q
+0P
+0T
+b11111111 R
+b0 %
+1(
+#10000
+0*
+0(
+#15000
+b11 D
+b11 S
+b11 @
+b10 7
+b111100000000011 ?
+b1 "
+b1 :
+1(
+#20000
+0(
+#25000
+b10000000 D
+b1000 S
+0E
+b1000 F
+1C
+16
+b0 .
+b10000000 @
+b11 2
+b10 4
+b101 3
+b1 5
+b11 7
+b0 ;
+b110110000000 ?
+b10 "
+b10 :
+1(
+#30000
+0(
+#35000
+1+
+b10100 D
+1=
+0C
+06
+b10100 @
+b0 2
+b0 4
+b1000 3
+b11 5
+b0 7
+b1001 ;
+b1001001100010100 ?
+b11 "
+b11 :
+1(
+#40000
+0(
+#45000
+0+
+1$
+b0 D
+b0 S
+1E
+b0 F
+1B
+09
+0=
+b0 @
+b0 3
+b0 5
+b1100 ;
+b1100000000000000 ?
+b100 "
+b100 :
+b1000 !
+1(
+#50000
+0(
+#55000
+1(
+#60000
+0(
+#65000
+1(
+#70000
+0(
+#75000
+1(
+#80000
+$dumpoff
+xT
+bx S
+bx R
+xQ
+xP
+xI
+xH
+bx G
+bx F
+xE
+bx D
+xC
+xB
+xA
+bx @
+bx ?
+x>
+x=
+bx <
+bx ;
+bx :
+x9
+x8
+bx 7
+x6
+bx 5
+bx 4
+bx 3
+bx 2
+bx 1
+x0
+x/
+bx .
+x-
+x,
+x+
+x*
+x)
+x(
+x'
+x&
+bx %
+x$
+x#
+bx "
+bx !
+$end
+0(

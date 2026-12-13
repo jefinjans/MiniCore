@@ -1,0 +1,4 @@
+@00
+74A5 // LDI R1, 0xA5
+D100 // PUSH R1
+A001 // JMP 0x01 until the next push faults.

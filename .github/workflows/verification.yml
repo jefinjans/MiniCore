@@ -1,0 +1,34 @@
+name: Verification
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  simulate:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install Icarus Verilog
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y iverilog
+      - name: Run verification suite
+        shell: pwsh
+        run: ./simulation/run-tests.ps1
+      - name: Save simulation logs and waveforms
+        if: always()
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: minicore-simulation
+          path: |
+            simulation/*.log
+            simulation/*.vcd
+            simulation/*.gtkw
+          if-no-files-found: ignore

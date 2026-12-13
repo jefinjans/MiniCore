@@ -1,0 +1,418 @@
+$date
+	Sun Dec 13 23:55:21 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module stack_tb $end
+$var wire 8 ! ram_fe [7:0] $end
+$var wire 8 " ram_ff [7:0] $end
+$var wire 8 # reg_r0 [7:0] $end
+$var wire 8 $ reg_r3 [7:0] $end
+$var wire 8 % underflow_sp [7:0] $end
+$var wire 8 & underflow_pc [7:0] $end
+$var wire 1 ' underflow_illegal $end
+$var wire 1 ( underflow_halted $end
+$var wire 1 ) underflow_fault $end
+$var wire 8 * overflow_sp [7:0] $end
+$var wire 8 + overflow_pc [7:0] $end
+$var wire 1 , overflow_illegal $end
+$var wire 1 - overflow_halted $end
+$var wire 1 . overflow_fault $end
+$var wire 8 / demo_sp [7:0] $end
+$var wire 8 0 demo_pc [7:0] $end
+$var wire 1 1 demo_illegal $end
+$var wire 1 2 demo_halted $end
+$var wire 1 3 demo_fault $end
+$var reg 1 4 clk $end
+$var reg 8 5 push_address [7:0] $end
+$var reg 1 6 reset_demo $end
+$var reg 1 7 reset_overflow $end
+$var reg 1 8 reset_underflow $end
+$upscope $end
+$scope module stack_tb $end
+$scope module demo $end
+$var wire 1 4 clk $end
+$var wire 1 9 data_write_enable $end
+$var wire 1 2 halted $end
+$var wire 1 1 illegal $end
+$var wire 1 6 reset $end
+$var wire 1 : stack_blocked $end
+$var wire 1 3 stack_fault $end
+$var wire 2 ; writeback_sel [1:0] $end
+$var wire 1 < stack_push $end
+$var wire 1 = stack_pop $end
+$var wire 8 > stack_address [7:0] $end
+$var wire 8 ? source_b [7:0] $end
+$var wire 8 @ source_a [7:0] $end
+$var wire 2 A rs2 [1:0] $end
+$var wire 2 B rs1 [1:0] $end
+$var wire 1 C reg_write $end
+$var wire 2 D rd [1:0] $end
+$var wire 1 E pc_load $end
+$var wire 1 F pc_enable $end
+$var wire 8 G pc [7:0] $end
+$var wire 4 H opcode [3:0] $end
+$var wire 8 I memory_data [7:0] $end
+$var wire 1 J mem_write $end
+$var wire 1 K mem_read $end
+$var wire 16 L instruction [15:0] $end
+$var wire 8 M imm8 [7:0] $end
+$var wire 1 N illegal_decoded $end
+$var wire 1 O halt_decoded $end
+$var wire 1 P flags_write $end
+$var wire 8 Q data_address [7:0] $end
+$var wire 1 R alu_zero $end
+$var wire 8 S alu_result [7:0] $end
+$var wire 3 T alu_op [2:0] $end
+$var wire 1 U alu_negative $end
+$var wire 1 V alu_carry $end
+$var parameter 184 W INIT_FILE $end
+$var parameter 8 X STACK_EMPTY $end
+$var parameter 8 Y STACK_FULL $end
+$var parameter 2 Z WB_ALU $end
+$var parameter 2 [ WB_IMM $end
+$var parameter 2 \ WB_MEM $end
+$var reg 1 ] carry_flag $end
+$var reg 1 ^ negative_flag $end
+$var reg 8 _ sp [7:0] $end
+$var reg 8 ` writeback_data [7:0] $end
+$var reg 1 a zero_flag $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b10 \
+b1 [
+b0 Z
+b1111111 Y
+b11111111 X
+b111000001110010011011110110011101110010011000010110110101110011001011110111001101110100011000010110001101101011010111110110010001100101011011010110111100101110011011010110010101101101 W
+$end
+#0
+$dumpvars
+xa
+b0 `
+bx _
+x^
+x]
+xV
+xU
+bx T
+bx S
+xR
+bx Q
+xP
+xO
+xN
+bx M
+bx L
+xK
+xJ
+b0 I
+bx H
+bx G
+xF
+xE
+bx D
+xC
+bx B
+bx A
+bx @
+bx ?
+bx >
+x=
+x<
+bx ;
+x:
+09
+18
+17
+16
+bx 5
+04
+03
+02
+01
+bx 0
+bx /
+0.
+0-
+0,
+bx +
+bx *
+0)
+0(
+0'
+bx &
+bx %
+bx $
+bx #
+bx "
+bx !
+$end
+#5000
+b10001 `
+0:
+0U
+b10001 Q
+b11111111 >
+1R
+b0 S
+0V
+b10001 M
+b0 ?
+b0 A
+b0 @
+b0 B
+b1 D
+b111 H
+0=
+0<
+0N
+0O
+0E
+1F
+0P
+0J
+0K
+1C
+b1 ;
+b0 T
+b111010000010001 L
+b0 0
+b0 G
+b0 $
+b0 #
+0^
+0]
+0a
+b11111111 /
+b11111111 _
+b0 &
+b11111111 %
+b0 +
+b11111111 *
+14
+#10000
+06
+04
+#15000
+b100010 Q
+b100010 `
+b100010 M
+b10 D
+b111100000100010 L
+b1 0
+b1 G
+14
+#20000
+04
+#25000
+19
+b11111111 Q
+b10001 `
+0R
+b10001 S
+1<
+1J
+0C
+b0 ;
+b0 M
+b10001 @
+b1 B
+b0 D
+b1101 H
+b1101000100000000 L
+b10 0
+b10 G
+14
+#30000
+04
+#35000
+b100010 `
+b11111110 Q
+b100010 S
+b11111110 >
+b100010 @
+b10 B
+b11111110 /
+b11111110 _
+b10001 "
+b1101001000000000 L
+b11 0
+b11 G
+14
+#40000
+04
+#45000
+b100010 I
+09
+b100010 `
+1R
+b0 S
+1=
+1K
+1C
+b10 ;
+0<
+0J
+b11111110 Q
+b0 @
+b0 B
+b1110 H
+b11111110 >
+b1110000000000000 L
+b100 0
+b100 G
+b100010 !
+b11111101 /
+b11111101 _
+14
+#50000
+04
+#55000
+b10001 `
+b10001 I
+b11111111 Q
+b11111111 >
+0R
+b1000100 S
+b11 D
+b11111110 /
+b11111110 _
+b100010 @
+b100010 ?
+b100010 #
+b1110110000000000 L
+b101 0
+b101 G
+14
+#60000
+04
+#65000
+19
+b0 I
+03
+b1000100 `
+1J
+0=
+0K
+0C
+b0 ;
+b10101 Q
+0:
+b10101 M
+b0 D
+b1001 H
+b11111111 >
+b1001000000010101 L
+b110 0
+b110 G
+b10001 $
+b11111111 /
+b11111111 _
+14
+#70000
+04
+#75000
+b10110 Q
+b110011 `
+b110011 S
+b10110 M
+b10001 @
+b11 B
+b1001001100010110 L
+b111 0
+b111 G
+14
+#80000
+04
+#85000
+09
+12
+b0 Q
+b1000100 `
+b1000100 S
+1O
+0F
+0J
+b0 M
+b100010 @
+b0 B
+b1100 H
+b1100000000000000 L
+b1000 0
+b1000 G
+14
+#90000
+04
+#95000
+14
+#100000
+$dumpoff
+xa
+bx `
+bx _
+x^
+x]
+xV
+xU
+bx T
+bx S
+xR
+bx Q
+xP
+xO
+xN
+bx M
+bx L
+xK
+xJ
+bx I
+bx H
+bx G
+xF
+xE
+bx D
+xC
+bx B
+bx A
+bx @
+bx ?
+bx >
+x=
+x<
+bx ;
+x:
+x9
+x8
+x7
+x6
+bx 5
+x4
+x3
+x2
+x1
+bx 0
+bx /
+x.
+x-
+x,
+bx +
+bx *
+x)
+x(
+x'
+bx &
+bx %
+bx $
+bx #
+bx "
+bx !
+$end
+04

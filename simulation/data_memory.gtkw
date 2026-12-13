@@ -1,0 +1,8 @@
+@28
+data_memory_tb.clk
+data_memory_tb.read_enable
+data_memory_tb.write_enable
+@22
+data_memory_tb.address[7:0]
+data_memory_tb.write_data[7:0]
+data_memory_tb.read_data[7:0]

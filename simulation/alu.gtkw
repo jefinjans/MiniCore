@@ -1,0 +1,10 @@
+@28
+alu_tb.op[2:0]
+@22
+alu_tb.a[7:0]
+alu_tb.b[7:0]
+alu_tb.result[7:0]
+@28
+alu_tb.carry
+alu_tb.zero
+alu_tb.negative

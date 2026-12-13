@@ -1,0 +1,12 @@
+@28
+instruction_memory_tb.clk
+instruction_memory_tb.reset
+@22
+instruction_memory_tb.pc[7:0]
+instruction_memory_tb.instruction[15:0]
+instruction_memory_tb.imm8[7:0]
+@28
+instruction_memory_tb.reg_write
+instruction_memory_tb.mem_write
+instruction_memory_tb.flags_write
+instruction_memory_tb.halt
